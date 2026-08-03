@@ -21,11 +21,15 @@
     border: none;
     font-weight: 600;
     font-size: 18px;
+    cursor: pointer;
 }
 
 /* Header Section */
 header {
     background-color: #FFF8F3;
+    background: url("./images/developer.png"), url("./images/header_bg.png"), #FFF8F3;
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
     padding-top: 30px;
 }
 
@@ -57,4 +61,43 @@ nav .menu a {
 
 nav .menu li {
     list-style-type: none;
+}
+
+/*Banner Section*/
+
+#banner {
+    margin: 30px 45px 0px 210px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#banner .banner-content {
+    max-width: 585px;
+}
+
+#banner .banner-content h2 {
+    font-size: 45px;
+    color: #474747;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+#banner .banner-content h1 {
+    font-size: 55px;
+    color: #181818;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+#banner .banner-content p {
+    font-size: 20px;
+    color: #757575;
+    margin-bottom: 30px;
+    line-height: 30px;
+}
+
+#banner .banner-img img {
+    max-width: 585px;
+    vertical-align: middle;
 }
