@@ -147,3 +147,57 @@ nav .menu li {
     font-weight: 700;
     font-weight: 500;
 }
+
+/*Skills Section*/
+
+#skill-container {
+    width: 65%;
+    max-width: 1140px;
+    margin: 100px auto 0px;
+    text-align: center;
+}
+
+#skill-container .section-heading {
+    max-width: 790px;
+    margin: 0 auto;
+}
+
+#skill-container .section-heading h2 {
+    margin-bottom: 30px;
+}
+
+#skill-container .section-heading p {
+    color: #757575;
+    font-size: 18px;
+    margin-bottom: 50px
+}
+
+#skill-container .skill-box {
+    display: flex;
+}
+
+#skill-container .skill-box .skill-card {
+    background-color: #FFFFFF;
+    text-align: left;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+#skill-container .skill-box .skill-card img {
+    margin-bottom: 20px;
+}
+
+#skill-container .skill-box .skill-card h3 {
+    color: #181818;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+#skill-container .skill-box .skill-card p {
+    color: #757575;
+    font-size: 15px;
+    line-height: 25px;
+}
