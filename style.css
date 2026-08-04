@@ -24,6 +24,10 @@
     cursor: pointer;
 }
 
+.text-center {
+    text-align: center;
+}
+
 /* Header Section */
 header {
     background-color: #FFF8F3;
@@ -247,4 +251,50 @@ nav .menu li {
     font-size: 15px;
     color: #757575;
     line-height: 25px;
+}
+
+/*Footer Section*/
+footer {
+    background-color: #FFF8F3;
+    margin-top: 83px;
+}
+
+footer .footer-container {
+    width: 65%;
+    min-width: 1140px;
+    padding: 130px 230px;
+    display: flex;
+    gap: 117px;
+}
+
+footer .footer-container .social {
+    width: 500px;
+}
+
+footer .footer-container h2 {
+    font-size: 35px;
+    color: #181818;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+footer .footer-container p {
+    font-size: 16px;
+    color: #474747;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+footer .footer-container a img {
+    margin-right: 20px;
+}
+
+footer .footer-container form input[type="text"],
+footer .footer-container form textarea {
+    width: 400px;
+    font-size: 14px;
+    color: #757575;
+    padding: 18px 30px;
+    margin-bottom: 20px;
+    border: none;
 }
